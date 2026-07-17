@@ -1,3 +1,29 @@
 {
-  "publications": []
+  "publications": [
+    {
+      "rfcNumber": 10003,
+      "files": [
+        {
+          "path": "rfc10003.html",
+          "type": "html"
+        },
+        {
+          "path": "rfc10003.notprepped.xml",
+          "type": "notprepped"
+        },
+        {
+          "path": "rfc10003.pdf",
+          "type": "pdf"
+        },
+        {
+          "path": "rfc10003.txt",
+          "type": "txt"
+        },
+        {
+          "path": "rfc10003.xml",
+          "type": "xml"
+        }
+      ]
+    }
+  ]
 }
